@@ -23,10 +23,12 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
 
+    steps:
     - uses: actions/download@v4
       with:
         name: hello-artifact
         path: ./artifacts
+
     - name: display hello text
       run: cat ./artifacts/hello.txt
         
