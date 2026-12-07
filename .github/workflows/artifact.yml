@@ -24,7 +24,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/download@v4
+    - name: download text file
+      uses: actions/download@v4
       with:
         name: hello-artifact
         path: ./artifacts
